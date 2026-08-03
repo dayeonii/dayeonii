@@ -38,10 +38,10 @@
 <table>
   <tr>
     <td>
-      <img width="420" src="https://github-readme-stats.vercel.app/api?username=dayeonii&show_icons=true&theme=transparent" />
+      <img width="420" src="https://github-stats-extended.vercel.app/api?username=dayeonii&show_icons=true&theme=transparent" />
     </td>
     <td>
-      <img width="320" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dayeonii&layout=compact" />
+      <img width="320" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dayeonii&layout=compact" />
     </td>
   </tr>
 </table>
