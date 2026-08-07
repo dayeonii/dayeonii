@@ -1,11 +1,18 @@
-<p align=center>
-  <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=dayeonii&utm_content=farm">
-<img
-  src="https://render.gitanimals.org/farms/dayeonii"
-  width="600"
-  height="300"
-/>
-</a>
+<p align="center">
+  <table align="center">
+    <tr>
+      <td>
+        <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=dayeonii&utm_content=farm">
+          <img src="https://render.gitanimals.org/farms/dayeonii" width="400" />
+        </a>
+      </td>
+      <td>
+        <a href="https://www.gitanimals.org/">
+          <img src="https://render.gitanimals.org/guilds/873406322547197718/draw" width="400" alt="gitanimals" />
+        </a>
+      </td>
+    </tr>
+  </table>
 </p>
 
 ## About me...
