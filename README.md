@@ -18,7 +18,7 @@
 ## About me...
 👩🏼‍💻 영남대학교 컴퓨터공학과 졸업 (2022.03\~2026.02) </br>
 📚 삼성청년SW∙AI아카데미 (SSAFY) 16기 JAVA 전공 (2026.07~) </br>
-📬 leedayeon015@gmail.com</br>
+📬 ldyeonnii@gmail.com</br>
 
 ## Studying...
 
